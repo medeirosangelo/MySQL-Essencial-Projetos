@@ -1,0 +1,801 @@
+id_funcionario,nome,cargo,departamento,data_contratacao,salario
+1,Gabrielly Fonseca,Desenvolvedor Júnior,Administrativo,2015-11-12,8077.63
+2,Igor Castro,Desenvolvedor Sênior,Administrativo,2023-04-23,5395.47
+3,Gustavo Azevedo,Recursos Humanos,Desenvolvimento,2022-02-09,15709.14
+4,Anthony Gabriel Siqueira,Gerente de Projeto,Dados,2017-05-08,5673.73
+5,Dr. Matheus das Neves,Desenvolvedor Pleno,Administrativo,2025-07-01,8772.08
+6,Maria Cecília Fonseca,Desenvolvedor Júnior,Dados,2016-07-17,13523.99
+7,Theodoro Rios,Desenvolvedor Júnior,Dados,2024-11-04,2437.89
+8,Maya Camargo,Gerente de Projeto,Desenvolvimento,2021-11-09,2243.77
+9,Giovanna Moreira,Gerente de Projeto,Dados,2024-11-25,11965.29
+10,Francisco Cassiano,Recursos Humanos,Desenvolvimento,2018-12-11,4573.32
+11,Kaique Garcia,Analista de Dados,Desenvolvimento,2024-06-27,7102.8
+12,Augusto Mendonça,Estagiário,Dados,2024-03-19,4685.48
+13,Ana Liz da Rocha,Desenvolvedor Pleno,Dados,2016-09-18,2284.2
+14,Emanuelly Sales,Recursos Humanos,Dados,2025-08-11,6568.68
+15,Gabriel Farias,Desenvolvedor Sênior,Consultoria,2016-09-03,9915.25
+16,Dra. Luna Barros,Gerente de Projeto,Dados,2025-05-26,6352.57
+17,Eloá Fonseca,Desenvolvedor Pleno,Dados,2022-02-07,14770.62
+18,Ana Sophia Pinto,Desenvolvedor Júnior,Dados,2017-05-19,4696.69
+19,Maria Fernanda Albuquerque,Estagiário,Dados,2017-07-11,8818.01
+20,Davi Luiz da Rocha,Desenvolvedor Sênior,Consultoria,2024-10-28,6589.73
+21,Dr. José Pedro Carvalho,Gerente de Projeto,Dados,2016-02-03,9444.27
+22,Kamilly Pinto,Analista de Dados,Desenvolvimento,2023-03-28,5047.62
+23,Alícia das Neves,Estagiário,Desenvolvimento,2021-10-15,6739.58
+24,Sr. Ryan Moreira,Analista de Dados,Dados,2017-05-10,8601.81
+25,Vinicius Costa,Desenvolvedor Pleno,Dados,2020-06-13,4304.24
+26,Bruno Pimenta,Estagiário,Dados,2020-11-02,1993.81
+27,Sophie Câmara,Desenvolvedor Sênior,Desenvolvimento,2017-05-11,8467.36
+28,Apollo da Cunha,Gerente de Projeto,Consultoria,2025-06-10,8762.13
+29,Sr. Arthur Miguel Mendonça,Desenvolvedor Sênior,Dados,2022-09-06,13562.67
+30,Matteo Almeida,Analista de Dados,Dados,2022-10-26,5421.29
+31,Isadora Nascimento,Desenvolvedor Sênior,Consultoria,2024-01-07,1893.19
+32,Mariah Brito,Recursos Humanos,Consultoria,2015-12-14,1769.78
+33,Brenda Souza,Recursos Humanos,Consultoria,2021-02-03,3412.81
+34,André Brito,Desenvolvedor Pleno,Desenvolvimento,2015-12-17,6706.37
+35,Emanuella Pires,Recursos Humanos,Consultoria,2022-09-19,1735.09
+36,Sr. Rodrigo Rezende,Gerente de Projeto,Desenvolvimento,2018-07-27,8348.74
+37,Ana Vitória Lima,Desenvolvedor Pleno,Administrativo,2025-02-06,4376.76
+38,Erick Nogueira,Desenvolvedor Pleno,Administrativo,2018-10-23,6144.19
+39,Rebeca Jesus,Gerente de Projeto,Administrativo,2018-10-17,6959.53
+40,Ravi Lucca da Paz,Desenvolvedor Sênior,Desenvolvimento,2021-01-28,7954.24
+41,Calebe Barros,Desenvolvedor Pleno,Desenvolvimento,2017-07-01,13451.68
+42,Pedro Henrique Nogueira,Estagiário,Consultoria,2016-12-17,6624.62
+43,Gustavo Henrique Melo,Gerente de Projeto,Dados,2023-10-25,4571.0
+44,Davi Luiz Souza,Desenvolvedor Júnior,Consultoria,2023-09-22,4362.35
+45,Bernardo Andrade,Analista de Dados,Desenvolvimento,2022-10-10,2480.52
+46,Sra. Sofia Almeida,Gerente de Projeto,Administrativo,2020-04-13,1781.25
+47,Rhavi Garcia,Estagiário,Dados,2024-07-28,3862.33
+48,José Miguel da Mata,Desenvolvedor Sênior,Desenvolvimento,2017-05-03,7539.76
+49,Rafaela Pastor,Gerente de Projeto,Dados,2025-09-14,2269.59
+50,Luiza Caldeira,Recursos Humanos,Administrativo,2020-04-13,6563.23
+51,Dra. Allana Silva,Desenvolvedor Sênior,Consultoria,2017-08-16,6512.03
+52,Cauã Vargas,Recursos Humanos,Dados,2019-08-03,4178.44
+53,Sr. Antônio Martins,Gerente de Projeto,Desenvolvimento,2023-02-22,13939.39
+54,Valentina Correia,Desenvolvedor Pleno,Desenvolvimento,2023-07-25,6894.68
+55,Isabella Mendes,Gerente de Projeto,Consultoria,2017-02-13,1768.33
+56,João Pedro Gonçalves,Desenvolvedor Júnior,Desenvolvimento,2021-06-15,5637.91
+57,Henry Brito,Gerente de Projeto,Consultoria,2025-09-21,6171.79
+58,Maria Helena da Luz,Recursos Humanos,Dados,2017-12-15,4559.57
+59,Pedro Henrique Pires,Recursos Humanos,Dados,2019-11-16,1654.27
+60,Sra. Beatriz Barros,Recursos Humanos,Dados,2023-05-04,5756.08
+61,Maria Luísa Pastor,Desenvolvedor Júnior,Administrativo,2025-02-04,15046.66
+62,Bryan da Cunha,Desenvolvedor Pleno,Dados,2017-12-14,1905.48
+63,Daniela Fernandes,Gerente de Projeto,Dados,2019-02-16,7295.3
+64,Alana Cunha,Desenvolvedor Sênior,Consultoria,2021-07-13,1765.76
+65,Ana Luiza Sales,Recursos Humanos,Desenvolvimento,2020-03-17,7317.03
+66,Kamilly Aparecida,Desenvolvedor Sênior,Consultoria,2016-10-02,4649.93
+67,Kaique Siqueira,Analista de Dados,Desenvolvimento,2024-10-30,6044.12
+68,Stella Guerra,Desenvolvedor Júnior,Administrativo,2022-04-28,4314.04
+69,Otto Peixoto,Gerente de Projeto,Consultoria,2021-11-01,4539.36
+70,Dra. Elisa Pacheco,Desenvolvedor Pleno,Administrativo,2018-08-18,16384.14
+71,Fernando Moraes,Desenvolvedor Sênior,Desenvolvimento,2021-02-08,9760.45
+72,Lucca Caldeira,Desenvolvedor Júnior,Consultoria,2017-01-27,3486.64
+73,Ana Lima,Desenvolvedor Júnior,Desenvolvimento,2023-02-28,4280.79
+74,Nicole da Cunha,Desenvolvedor Pleno,Consultoria,2023-01-24,13022.26
+75,Maria Luiza Ramos,Desenvolvedor Sênior,Consultoria,2018-07-28,6819.15
+76,Mirella da Rocha,Desenvolvedor Sênior,Consultoria,2021-04-17,7977.88
+77,Maria Laura Sousa,Analista de Dados,Desenvolvimento,2016-06-28,4354.43
+78,Arthur Miguel Sousa,Estagiário,Consultoria,2022-08-26,14009.95
+79,Camila Sá,Analista de Dados,Consultoria,2021-04-12,15482.81
+80,Heitor Almeida,Estagiário,Consultoria,2025-09-04,2123.38
+81,Maria Sophia Aparecida,Gerente de Projeto,Administrativo,2025-07-29,6044.67
+82,Heloisa Carvalho,Desenvolvedor Pleno,Dados,2022-03-17,3810.3
+83,Vitor Gabriel Sampaio,Gerente de Projeto,Dados,2018-12-27,4974.2
+84,Igor Silveira,Desenvolvedor Júnior,Consultoria,2024-09-27,3071.15
+85,Dante Ramos,Desenvolvedor Júnior,Consultoria,2023-07-01,3392.2
+86,Mirella Rodrigues,Recursos Humanos,Dados,2021-01-11,4462.07
+87,Juliana Barros,Gerente de Projeto,Dados,2019-10-05,3984.11
+88,Joana Andrade,Gerente de Projeto,Desenvolvimento,2022-01-13,5981.1
+89,Lucca Gomes,Analista de Dados,Desenvolvimento,2016-02-19,7401.96
+90,Giovanna Garcia,Recursos Humanos,Administrativo,2021-06-19,8980.72
+91,Murilo Montenegro,Recursos Humanos,Consultoria,2020-05-15,10747.64
+92,Augusto da Conceição,Estagiário,Consultoria,2021-07-02,4308.11
+93,Laís Cassiano,Desenvolvedor Júnior,Administrativo,2023-08-10,2422.68
+94,Ana da Rosa,Recursos Humanos,Consultoria,2017-11-05,11166.68
+95,Sr. Joaquim Abreu,Desenvolvedor Júnior,Administrativo,2022-10-25,7542.43
+96,Benicio Farias,Gerente de Projeto,Administrativo,2023-07-14,15477.97
+97,Sr. Felipe Macedo,Desenvolvedor Júnior,Administrativo,2023-09-23,4724.16
+98,Lunna Moraes,Analista de Dados,Dados,2025-01-14,10742.27
+99,Ryan Rodrigues,Recursos Humanos,Dados,2018-05-22,2405.19
+100,Isaac Novaes,Desenvolvedor Júnior,Desenvolvimento,2019-09-01,19756.38
+101,Dr. Henry Gabriel Gonçalves,Desenvolvedor Pleno,Dados,2025-08-15,8388.56
+102,Amanda Câmara,Recursos Humanos,Consultoria,2024-05-30,8666.87
+103,Theodoro Borges,Desenvolvedor Pleno,Dados,2025-10-23,7648.81
+104,Otto Nunes,Estagiário,Dados,2019-08-05,4486.63
+105,Luísa Almeida,Estagiário,Desenvolvimento,2020-05-02,5012.22
+106,Joaquim Casa Grande,Desenvolvedor Pleno,Administrativo,2019-09-21,3465.52
+107,Maria Fernanda da Luz,Recursos Humanos,Consultoria,2018-11-09,6754.6
+108,Luiz Gustavo Vasconcelos,Desenvolvedor Pleno,Consultoria,2022-04-21,2137.44
+109,Maria Clara Ramos,Estagiário,Administrativo,2017-01-28,4691.28
+110,Luna Monteiro,Desenvolvedor Sênior,Administrativo,2022-09-16,11941.04
+111,Luiz Gustavo Monteiro,Gerente de Projeto,Consultoria,2023-04-19,1775.13
+112,Nina Rodrigues,Estagiário,Dados,2016-12-13,16389.41
+113,Natália Pacheco,Desenvolvedor Pleno,Desenvolvimento,2017-01-04,3549.38
+114,Sophie Viana,Estagiário,Desenvolvimento,2021-04-21,4840.08
+115,Cecilia Lopes,Desenvolvedor Sênior,Dados,2016-07-05,5204.69
+116,Ana Carolina Monteiro,Estagiário,Dados,2021-01-09,4418.12
+117,Vitória Nunes,Desenvolvedor Sênior,Desenvolvimento,2020-06-27,14687.14
+118,Letícia Cunha,Gerente de Projeto,Consultoria,2020-01-06,4903.18
+119,Heitor Castro,Gerente de Projeto,Dados,2020-07-27,7584.95
+120,Alana Moraes,Recursos Humanos,Dados,2021-10-28,7009.61
+121,André da Luz,Gerente de Projeto,Desenvolvimento,2016-08-08,10022.14
+122,Zoe Garcia,Gerente de Projeto,Dados,2017-05-22,14083.08
+123,Luísa Mendonça,Estagiário,Consultoria,2017-06-06,8057.98
+124,Dr. Henry Sales,Desenvolvedor Pleno,Administrativo,2023-11-14,6015.38
+125,Dr. Caleb Costela,Gerente de Projeto,Consultoria,2018-10-12,14589.37
+126,Raquel das Neves,Desenvolvedor Pleno,Consultoria,2024-06-08,11082.96
+127,Ayla Rodrigues,Estagiário,Desenvolvimento,2022-12-28,11267.43
+128,Paulo Mendonça,Desenvolvedor Sênior,Desenvolvimento,2019-11-27,6592.06
+129,Dr. Pedro Nascimento,Gerente de Projeto,Consultoria,2016-01-13,7367.75
+130,Thomas Câmara,Desenvolvedor Júnior,Desenvolvimento,2021-11-01,1672.85
+131,Joaquim Pires,Estagiário,Dados,2024-11-01,4112.19
+132,Helena da Paz,Analista de Dados,Consultoria,2018-04-26,19702.45
+133,Pedro Lucas Lopes,Gerente de Projeto,Consultoria,2016-02-17,5035.91
+134,Henry Gabriel Moraes,Desenvolvedor Sênior,Consultoria,2024-07-21,7370.59
+135,Gustavo Henrique da Rocha,Recursos Humanos,Administrativo,2022-01-22,7961.9
+136,Caio Cirino,Estagiário,Administrativo,2018-06-27,6980.57
+137,Sophie Silveira,Recursos Humanos,Desenvolvimento,2018-09-18,16342.71
+138,Hadassa Pereira,Desenvolvedor Sênior,Consultoria,2016-09-22,6992.71
+139,Dr. Fernando Cardoso,Gerente de Projeto,Administrativo,2022-04-22,14537.36
+140,Daniel Vieira,Desenvolvedor Pleno,Consultoria,2018-09-16,4573.65
+141,Luana Duarte,Estagiário,Consultoria,2025-01-03,18735.16
+142,Maria Clara Dias,Desenvolvedor Júnior,Administrativo,2024-02-20,7429.7
+143,André Porto,Analista de Dados,Consultoria,2019-08-26,5765.93
+144,Dra. Ana Lívia Lopes,Estagiário,Consultoria,2017-02-06,5722.11
+145,Letícia Gonçalves,Desenvolvedor Sênior,Consultoria,2025-05-09,4791.94
+146,Ágatha Cardoso,Analista de Dados,Dados,2016-08-12,4826.37
+147,Léo Novaes,Analista de Dados,Consultoria,2025-01-04,1503.99
+148,Ana Júlia Nunes,Estagiário,Dados,2016-06-10,10170.87
+149,Renan Alves,Gerente de Projeto,Consultoria,2019-01-16,5961.01
+150,Benicio Teixeira,Desenvolvedor Sênior,Desenvolvimento,2022-10-02,1892.07
+151,Luiz Miguel Pinto,Desenvolvedor Júnior,Desenvolvimento,2024-08-25,4561.57
+152,Isabelly Dias,Desenvolvedor Pleno,Administrativo,2017-08-13,1732.14
+153,Manuella Macedo,Recursos Humanos,Desenvolvimento,2025-03-10,4695.87
+154,Isis Garcia,Estagiário,Administrativo,2017-09-14,5002.16
+155,Davi Luiz Câmara,Recursos Humanos,Dados,2020-04-23,2420.47
+156,Sr. Noah Pimenta,Desenvolvedor Sênior,Administrativo,2025-04-06,2197.39
+157,Lavínia Jesus,Analista de Dados,Administrativo,2020-06-10,5249.86
+158,Srta. Joana Duarte,Desenvolvedor Júnior,Desenvolvimento,2020-01-07,2434.76
+159,Valentina Silva,Gerente de Projeto,Consultoria,2022-08-25,5529.77
+160,Theo Souza,Estagiário,Consultoria,2018-07-13,7584.83
+161,Srta. Hadassa Moreira,Estagiário,Dados,2018-09-30,3406.49
+162,Milena Cavalcante,Estagiário,Desenvolvimento,2019-09-09,19088.34
+163,Dr. Benício da Cunha,Desenvolvedor Sênior,Dados,2020-07-19,9072.11
+164,Carolina Pereira,Estagiário,Dados,2023-01-22,1801.39
+165,Gustavo Brito,Analista de Dados,Administrativo,2018-12-23,1830.78
+166,Ravy Cavalcanti,Desenvolvedor Pleno,Desenvolvimento,2019-07-20,9805.52
+167,Maysa Cunha,Analista de Dados,Consultoria,2017-07-29,13484.85
+168,Theodoro Teixeira,Desenvolvedor Júnior,Administrativo,2019-10-22,17953.08
+169,Maria Fernanda Marques,Desenvolvedor Júnior,Administrativo,2018-09-21,12286.49
+170,Davi Lucca Gonçalves,Desenvolvedor Sênior,Dados,2022-09-13,3815.14
+171,João Miguel Câmara,Estagiário,Consultoria,2017-07-09,7797.91
+172,Maria Isis Monteiro,Desenvolvedor Júnior,Administrativo,2025-09-20,4417.99
+173,Fernanda Vargas,Desenvolvedor Júnior,Desenvolvimento,2023-08-08,12365.91
+174,Evelyn Câmara,Desenvolvedor Pleno,Dados,2018-10-28,17881.12
+175,Josué Pimenta,Analista de Dados,Desenvolvimento,2021-10-15,2465.04
+176,José Rios,Desenvolvedor Pleno,Consultoria,2017-10-08,4679.12
+177,Rebeca Nogueira,Desenvolvedor Júnior,Consultoria,2025-04-19,1860.09
+178,Eduardo Abreu,Gerente de Projeto,Administrativo,2023-07-06,3397.06
+179,Maysa Campos,Desenvolvedor Sênior,Dados,2018-09-21,5741.69
+180,Dr. Léo Barbosa,Gerente de Projeto,Administrativo,2022-12-05,16300.07
+181,Samuel Novaes,Desenvolvedor Júnior,Desenvolvimento,2023-07-05,12876.62
+182,Daniela Camargo,Gerente de Projeto,Consultoria,2016-10-16,7020.39
+183,José Miguel Garcia,Desenvolvedor Pleno,Dados,2020-06-17,6189.85
+184,Isaque Nascimento,Estagiário,Dados,2018-10-19,5928.84
+185,José da Luz,Estagiário,Consultoria,2025-02-01,12089.56
+186,Fernanda Caldeira,Analista de Dados,Consultoria,2021-05-28,6348.06
+187,Murilo Silva,Analista de Dados,Administrativo,2019-11-29,4880.38
+188,Heloísa Barbosa,Desenvolvedor Júnior,Desenvolvimento,2020-07-24,8787.54
+189,Sra. Olivia Albuquerque,Gerente de Projeto,Consultoria,2016-01-05,7834.66
+190,Luana Oliveira,Estagiário,Dados,2023-04-10,4876.83
+191,Raul Aragão,Analista de Dados,Dados,2023-12-23,8658.31
+192,Sr. Gael Henrique Sampaio,Desenvolvedor Pleno,Desenvolvimento,2022-04-13,8606.72
+193,João Vitor Sá,Recursos Humanos,Desenvolvimento,2020-12-15,5393.75
+194,Bruno Fonseca,Desenvolvedor Pleno,Desenvolvimento,2023-03-30,11993.01
+195,Kamilly Rodrigues,Recursos Humanos,Dados,2018-04-02,15284.93
+196,Marcelo Correia,Analista de Dados,Consultoria,2020-08-18,18047.23
+197,Caio Carvalho,Analista de Dados,Desenvolvimento,2021-06-11,14532.16
+198,Davi Ferreira,Estagiário,Consultoria,2018-10-01,12960.43
+199,Fernando Freitas,Desenvolvedor Sênior,Dados,2017-05-23,4922.81
+200,Maria da Rosa,Desenvolvedor Júnior,Dados,2025-07-09,3426.2
+201,Vitor Nogueira,Desenvolvedor Sênior,Dados,2018-07-16,11917.53
+202,Natália Casa Grande,Desenvolvedor Pleno,Desenvolvimento,2017-05-25,7750.5
+203,Miguel Porto,Analista de Dados,Dados,2018-04-12,5213.27
+204,Rafael Alves,Desenvolvedor Júnior,Consultoria,2023-03-04,7984.78
+205,Sra. Heloísa Nascimento,Gerente de Projeto,Administrativo,2019-01-24,8954.65
+206,Henrique Lima,Estagiário,Dados,2017-11-04,6945.31
+207,Sr. Léo Jesus,Gerente de Projeto,Dados,2017-07-17,7085.68
+208,Alice Pimenta,Estagiário,Desenvolvimento,2016-01-27,6288.0
+209,Esther Ribeiro,Estagiário,Consultoria,2017-06-04,4173.11
+210,Maria Isis Moraes,Analista de Dados,Consultoria,2021-12-29,6085.57
+211,Marcos Vinicius Gomes,Gerente de Projeto,Administrativo,2025-01-14,4427.07
+212,Luna Moraes,Recursos Humanos,Desenvolvimento,2021-03-24,19962.25
+213,Ana Carolina Monteiro,Recursos Humanos,Desenvolvimento,2016-08-12,7975.95
+214,Manuela Pimenta,Desenvolvedor Júnior,Administrativo,2016-03-11,8284.1
+215,Luna Gomes,Gerente de Projeto,Administrativo,2025-06-02,8799.41
+216,Benicio Rezende,Estagiário,Consultoria,2018-08-13,3456.17
+217,Srta. Maria Luísa Nascimento,Desenvolvedor Pleno,Desenvolvimento,2025-04-08,6255.3
+218,Vinícius Marques,Recursos Humanos,Dados,2020-02-17,1908.99
+219,Léo Peixoto,Analista de Dados,Administrativo,2017-01-04,9153.28
+220,Heitor Freitas,Recursos Humanos,Dados,2019-07-10,1730.93
+221,Alícia Almeida,Desenvolvedor Júnior,Dados,2022-01-15,7508.08
+222,Carlos Eduardo Melo,Analista de Dados,Consultoria,2020-11-28,2150.65
+223,Maria Liz Aragão,Estagiário,Consultoria,2023-08-08,4789.22
+224,Diogo Barbosa,Recursos Humanos,Administrativo,2022-10-01,4601.22
+225,Apollo Martins,Gerente de Projeto,Dados,2025-03-09,14343.53
+226,Maria Laura Câmara,Desenvolvedor Pleno,Administrativo,2018-09-20,7836.58
+227,Ana Júlia Machado,Recursos Humanos,Administrativo,2022-06-01,7681.61
+228,João Pedro Duarte,Gerente de Projeto,Consultoria,2024-08-04,5279.97
+229,Ana Júlia Peixoto,Desenvolvedor Pleno,Administrativo,2019-08-28,12171.59
+230,Enrico Castro,Desenvolvedor Júnior,Desenvolvimento,2022-07-09,5973.17
+231,Asafe das Neves,Gerente de Projeto,Consultoria,2017-07-10,1590.91
+232,Enzo Viana,Desenvolvedor Júnior,Administrativo,2015-12-22,19037.46
+233,Davi Nascimento,Desenvolvedor Sênior,Dados,2016-07-11,11472.74
+234,Henrique Jesus,Desenvolvedor Pleno,Consultoria,2023-06-25,6313.27
+235,Mariane Melo,Desenvolvedor Júnior,Desenvolvimento,2025-01-17,6582.5
+236,Clara Montenegro,Analista de Dados,Desenvolvimento,2016-07-30,1826.18
+237,Sr. Gael da Cunha,Estagiário,Dados,2023-09-26,2183.98
+238,Luiz Miguel Barbosa,Gerente de Projeto,Desenvolvimento,2022-01-24,11420.93
+239,Ravi Lucca Moreira,Desenvolvedor Júnior,Administrativo,2023-03-06,6742.96
+240,Luiza Macedo,Estagiário,Consultoria,2020-08-07,3369.21
+241,Mateus Barbosa,Gerente de Projeto,Consultoria,2020-02-24,4208.05
+242,Sr. Ian Almeida,Gerente de Projeto,Dados,2017-03-22,13926.9
+243,Theo Barbosa,Recursos Humanos,Administrativo,2017-09-08,19271.18
+244,Vitória Costela,Desenvolvedor Sênior,Desenvolvimento,2019-05-27,2484.9
+245,Sr. Liam Dias,Estagiário,Consultoria,2017-08-30,5858.81
+246,Enzo Cunha,Estagiário,Consultoria,2020-01-23,1682.0
+247,Luna Cirino,Desenvolvedor Júnior,Dados,2017-07-09,15221.99
+248,Dra. Luna Borges,Desenvolvedor Júnior,Dados,2019-08-16,2211.34
+249,Srta. Alexia Costa,Estagiário,Consultoria,2022-01-12,3716.13
+250,Sr. Lucas Gabriel Pires,Recursos Humanos,Dados,2015-11-05,4476.85
+251,João Pedro Campos,Gerente de Projeto,Desenvolvimento,2023-06-05,6557.52
+252,Fernanda Vasconcelos,Analista de Dados,Desenvolvimento,2024-11-26,2160.88
+253,Mariana Martins,Desenvolvedor Sênior,Desenvolvimento,2023-11-27,19768.09
+254,Ana Laura Cavalcante,Analista de Dados,Desenvolvimento,2016-04-08,10572.53
+255,Luiz Miguel Cassiano,Desenvolvedor Sênior,Administrativo,2017-01-12,13767.87
+256,Larissa Gomes,Analista de Dados,Desenvolvimento,2017-07-07,4970.51
+257,Joana da Paz,Gerente de Projeto,Desenvolvimento,2023-10-27,1757.38
+258,Lívia da Costa,Gerente de Projeto,Consultoria,2019-09-02,5667.5
+259,Bernardo Aragão,Desenvolvedor Sênior,Consultoria,2016-11-16,10169.25
+260,Stella Melo,Gerente de Projeto,Desenvolvimento,2019-01-14,15890.73
+261,Gabriel Sampaio,Recursos Humanos,Consultoria,2022-12-30,13937.52
+262,Clara Cavalcanti,Desenvolvedor Pleno,Desenvolvimento,2020-10-27,2346.55
+263,João Vitor Casa Grande,Estagiário,Dados,2015-12-20,5346.8
+264,Maria Isis Aparecida,Analista de Dados,Consultoria,2022-11-20,7522.57
+265,Sra. Ana Vitória Pires,Desenvolvedor Sênior,Desenvolvimento,2021-02-15,5467.32
+266,Lívia Rocha,Desenvolvedor Pleno,Dados,2024-10-05,6204.46
+267,Srta. Maya Correia,Desenvolvedor Pleno,Desenvolvimento,2017-12-28,7901.98
+268,Arthur Gabriel Cirino,Desenvolvedor Júnior,Dados,2018-07-26,10169.6
+269,Emanuella Araújo,Estagiário,Consultoria,2015-11-25,8226.45
+270,Thomas Novaes,Desenvolvedor Sênior,Desenvolvimento,2024-09-20,19469.36
+271,Sra. Fernanda Moura,Recursos Humanos,Administrativo,2017-12-02,7533.12
+272,Sr. Isaque Oliveira,Desenvolvedor Júnior,Desenvolvimento,2025-01-25,3298.14
+273,Larissa Pastor,Desenvolvedor Júnior,Administrativo,2020-10-30,5685.59
+274,Joana da Mata,Analista de Dados,Dados,2017-12-30,12682.06
+275,Mirella Azevedo,Gerente de Projeto,Desenvolvimento,2022-04-05,14670.7
+276,Theodoro Aparecida,Analista de Dados,Desenvolvimento,2025-10-14,1828.06
+277,Davi Jesus,Desenvolvedor Sênior,Administrativo,2022-02-24,6343.08
+278,Sr. Yuri Fernandes,Desenvolvedor Sênior,Desenvolvimento,2019-07-19,2471.57
+279,Vitor Hugo Rodrigues,Desenvolvedor Sênior,Consultoria,2023-08-18,3241.97
+280,Liam Cavalcanti,Analista de Dados,Consultoria,2018-05-07,6935.04
+281,Ravi Lucca Macedo,Desenvolvedor Sênior,Dados,2021-08-26,1657.17
+282,Manuela Cavalcante,Analista de Dados,Dados,2016-02-20,2250.75
+283,Sra. Ester da Rosa,Desenvolvedor Sênior,Consultoria,2025-07-17,8594.8
+284,Vitor Hugo Fonseca,Analista de Dados,Administrativo,2025-06-04,3411.09
+285,Antonella Siqueira,Estagiário,Administrativo,2022-07-20,3367.57
+286,Rhavi Araújo,Analista de Dados,Desenvolvimento,2019-12-27,7171.96
+287,Asafe Freitas,Estagiário,Dados,2021-02-25,3460.52
+288,Antonella Lima,Recursos Humanos,Consultoria,2022-08-21,1767.25
+289,Maria Helena Freitas,Estagiário,Dados,2024-01-29,3562.13
+290,Srta. Lorena Pacheco,Estagiário,Dados,2022-11-23,6148.66
+291,Manuella da Conceição,Desenvolvedor Pleno,Administrativo,2021-11-25,8886.09
+292,Benjamin Pinto,Desenvolvedor Sênior,Administrativo,2020-02-06,8616.6
+293,Beatriz Câmara,Estagiário,Desenvolvimento,2022-06-20,6752.06
+294,Erick das Neves,Desenvolvedor Pleno,Consultoria,2021-11-17,6896.49
+295,Henry Nunes,Estagiário,Consultoria,2020-05-16,5931.07
+296,Júlia Costela,Estagiário,Consultoria,2023-03-07,5350.4
+297,Lucca da Mata,Desenvolvedor Sênior,Consultoria,2024-11-04,10493.55
+298,Sr. Dante Correia,Gerente de Projeto,Dados,2019-01-06,6775.63
+299,Sra. Carolina Freitas,Desenvolvedor Júnior,Dados,2018-04-24,3621.56
+300,Luigi Sousa,Recursos Humanos,Desenvolvimento,2024-12-27,5249.79
+301,Sr. Erick Vieira,Recursos Humanos,Consultoria,2016-08-11,7125.28
+302,Ryan da Paz,Analista de Dados,Administrativo,2019-11-15,4716.58
+303,Sra. Isabel Borges,Analista de Dados,Administrativo,2022-03-13,3590.52
+304,Luana Melo,Desenvolvedor Sênior,Consultoria,2019-09-11,8891.13
+305,Clara Rios,Gerente de Projeto,Desenvolvimento,2019-09-23,5297.44
+306,Ana Clara Santos,Desenvolvedor Júnior,Desenvolvimento,2024-09-24,3147.44
+307,Davi Luiz Siqueira,Analista de Dados,Desenvolvimento,2020-11-15,4691.69
+308,Mariana Azevedo,Desenvolvedor Sênior,Dados,2025-07-01,4855.93
+309,Brenda Teixeira,Estagiário,Desenvolvimento,2018-07-22,2415.19
+310,Rebeca Melo,Desenvolvedor Júnior,Dados,2021-11-16,5531.54
+311,Lavínia Câmara,Gerente de Projeto,Administrativo,2022-01-09,6770.76
+312,Raquel Vieira,Gerente de Projeto,Desenvolvimento,2024-06-19,2408.46
+313,Maria Julia Câmara,Desenvolvedor Sênior,Desenvolvimento,2025-06-26,4991.6
+314,Alexandre Oliveira,Gerente de Projeto,Desenvolvimento,2017-03-15,5869.86
+315,Isabelly Freitas,Desenvolvedor Júnior,Dados,2017-05-06,4047.46
+316,Henry Gabriel Peixoto,Estagiário,Desenvolvimento,2017-04-18,4696.07
+317,Bento da Rosa,Estagiário,Consultoria,2015-12-01,19793.21
+318,Lorena Moura,Desenvolvedor Pleno,Dados,2016-02-15,7520.36
+319,Yasmin Sá,Gerente de Projeto,Consultoria,2021-09-27,8939.82
+320,Thomas Casa Grande,Analista de Dados,Dados,2017-06-14,3046.87
+321,Laura Pacheco,Desenvolvedor Sênior,Administrativo,2018-11-13,2287.85
+322,Gabrielly Cunha,Desenvolvedor Pleno,Dados,2016-04-05,2162.04
+323,Nicolas Melo,Desenvolvedor Sênior,Desenvolvimento,2017-06-03,6220.7
+324,Isabella Vargas,Recursos Humanos,Consultoria,2019-06-17,5872.15
+325,Enzo Ribeiro,Desenvolvedor Júnior,Desenvolvimento,2018-01-19,5056.02
+326,Julia da Luz,Analista de Dados,Dados,2023-08-04,12189.21
+327,Juan Santos,Analista de Dados,Consultoria,2021-08-30,19042.47
+328,Luiz Henrique Correia,Gerente de Projeto,Dados,2015-11-13,4848.0
+329,Bryan Cunha,Desenvolvedor Pleno,Desenvolvimento,2018-12-01,10188.89
+330,Ana Julia Oliveira,Estagiário,Administrativo,2019-07-25,2021.64
+331,Hadassa Freitas,Gerente de Projeto,Desenvolvimento,2025-01-23,3103.99
+332,Mathias Souza,Desenvolvedor Pleno,Desenvolvimento,2015-11-30,4048.24
+333,Isabelly Nunes,Desenvolvedor Júnior,Consultoria,2016-11-22,17006.83
+334,Manuela Costela,Desenvolvedor Sênior,Desenvolvimento,2020-07-30,4461.09
+335,Fernando Vasconcelos,Desenvolvedor Pleno,Desenvolvimento,2017-08-24,6040.59
+336,Sra. Maria Luiza Pires,Desenvolvedor Júnior,Administrativo,2021-08-08,6864.76
+337,Rafael Monteiro,Analista de Dados,Desenvolvimento,2017-06-30,9495.32
+338,Marina Fonseca,Recursos Humanos,Administrativo,2018-07-18,1566.75
+339,Noah da Mata,Gerente de Projeto,Desenvolvimento,2017-08-23,7511.3
+340,Guilherme Ramos,Gerente de Projeto,Administrativo,2018-11-08,5456.62
+341,Alexandre Leão,Estagiário,Administrativo,2021-12-28,7632.42
+342,Alana Novaes,Recursos Humanos,Dados,2023-03-19,8435.76
+343,Lunna Cavalcante,Estagiário,Administrativo,2017-10-26,6654.16
+344,Mateus Cavalcante,Estagiário,Consultoria,2016-02-16,11359.12
+345,Raul Rocha,Recursos Humanos,Administrativo,2020-09-13,3845.7
+346,Samuel Almeida,Desenvolvedor Júnior,Dados,2019-12-20,1932.61
+347,Emanuelly Caldeira,Desenvolvedor Sênior,Consultoria,2024-05-30,7361.69
+348,Ágatha Azevedo,Desenvolvedor Júnior,Administrativo,2024-04-30,18231.47
+349,Maria Julia da Cruz,Desenvolvedor Pleno,Desenvolvimento,2024-11-22,8130.37
+350,Srta. Lunna Ramos,Desenvolvedor Pleno,Administrativo,2024-05-08,5053.76
+351,Maria Cecília Ramos,Analista de Dados,Consultoria,2023-05-01,4659.55
+352,Bianca da Mata,Desenvolvedor Júnior,Consultoria,2023-06-05,7740.62
+353,Anthony Gabriel Barros,Desenvolvedor Júnior,Administrativo,2020-05-17,2140.0
+354,Marcela Barbosa,Analista de Dados,Desenvolvimento,2017-04-30,8025.56
+355,Clarice Cavalcante,Analista de Dados,Desenvolvimento,2016-12-15,1788.66
+356,Maria Alice Pires,Recursos Humanos,Desenvolvimento,2025-02-11,3499.65
+357,Davi Miguel Cardoso,Analista de Dados,Consultoria,2019-05-07,8407.91
+358,Sr. Henry Gabriel Martins,Desenvolvedor Júnior,Consultoria,2017-07-08,10678.91
+359,Daniel Azevedo,Desenvolvedor Júnior,Dados,2015-12-12,3908.02
+360,Olivia Costela,Desenvolvedor Sênior,Consultoria,2016-06-28,12361.03
+361,Marcela Martins,Desenvolvedor Sênior,Consultoria,2019-09-01,18635.06
+362,André Azevedo,Desenvolvedor Pleno,Consultoria,2018-11-30,4312.82
+363,Lunna Monteiro,Desenvolvedor Sênior,Dados,2025-03-07,12594.58
+364,Dr. João Vitor Dias,Analista de Dados,Dados,2024-12-12,15691.2
+365,Maria Helena Novaes,Desenvolvedor Sênior,Desenvolvimento,2020-06-24,5019.56
+366,Ana Laura Fogaça,Gerente de Projeto,Consultoria,2015-11-20,8623.28
+367,Emanuella Brito,Desenvolvedor Sênior,Desenvolvimento,2023-09-19,2409.9
+368,Davi Lucas da Rocha,Desenvolvedor Júnior,Consultoria,2023-02-02,8868.3
+369,Felipe Pinto,Desenvolvedor Júnior,Dados,2023-06-11,7910.37
+370,Thomas Gomes,Analista de Dados,Desenvolvimento,2020-05-18,8346.93
+371,Davi Lucca Alves,Desenvolvedor Pleno,Administrativo,2021-01-23,8306.1
+372,Sra. Maria Julia Cassiano,Desenvolvedor Júnior,Desenvolvimento,2019-01-28,15669.48
+373,Gustavo Henrique Cassiano,Analista de Dados,Dados,2022-07-24,1797.84
+374,Ian da Cunha,Recursos Humanos,Desenvolvimento,2019-02-12,4026.03
+375,Sarah Monteiro,Desenvolvedor Pleno,Consultoria,2019-05-10,7287.66
+376,Augusto Gomes,Desenvolvedor Sênior,Desenvolvimento,2023-05-21,6351.1
+377,Emanuelly Cirino,Gerente de Projeto,Consultoria,2018-01-10,6778.73
+378,Valentina Martins,Gerente de Projeto,Administrativo,2018-04-30,4086.38
+379,Eduardo Aparecida,Analista de Dados,Desenvolvimento,2021-05-24,7234.82
+380,Hellena da Cruz,Recursos Humanos,Administrativo,2023-12-17,1891.83
+381,Otávio da Costa,Recursos Humanos,Consultoria,2016-03-26,1816.83
+382,Davi Luiz Fernandes,Recursos Humanos,Dados,2019-04-26,8180.21
+383,Lucas Campos,Gerente de Projeto,Administrativo,2022-02-05,7153.58
+384,Arthur Gabriel Borges,Analista de Dados,Consultoria,2020-08-29,7787.85
+385,Erick Ribeiro,Desenvolvedor Sênior,Consultoria,2024-11-25,17163.58
+386,Otto Campos,Desenvolvedor Júnior,Dados,2021-04-22,10801.64
+387,Sofia Caldeira,Desenvolvedor Júnior,Dados,2017-09-09,3470.7
+388,Milena Sousa,Desenvolvedor Júnior,Desenvolvimento,2017-10-12,12042.29
+389,Isabela Alves,Analista de Dados,Administrativo,2015-11-06,8185.03
+390,Dr. Davi Campos,Desenvolvedor Júnior,Desenvolvimento,2017-05-22,10823.1
+391,Aylla Pereira,Desenvolvedor Sênior,Dados,2024-09-06,7561.66
+392,Aylla Rodrigues,Analista de Dados,Dados,2022-05-15,14683.63
+393,João Guilherme Nunes,Recursos Humanos,Consultoria,2019-02-24,4552.7
+394,Isabel da Mata,Desenvolvedor Pleno,Administrativo,2024-09-15,1813.16
+395,Dra. Isabel Mendes,Gerente de Projeto,Administrativo,2025-10-10,5352.23
+396,Aurora Siqueira,Desenvolvedor Júnior,Consultoria,2023-11-09,1842.17
+397,Vitor Cunha,Gerente de Projeto,Consultoria,2019-03-26,7844.53
+398,Caleb Lopes,Estagiário,Administrativo,2022-03-18,4430.76
+399,Lívia Casa Grande,Analista de Dados,Dados,2022-03-06,14636.49
+400,Maria Alice Silva,Estagiário,Dados,2017-02-16,16836.22
+401,Murilo Moura,Estagiário,Administrativo,2016-07-22,7463.7
+402,Isaque Borges,Analista de Dados,Consultoria,2020-01-26,9594.22
+403,Ana Sophia Melo,Recursos Humanos,Desenvolvimento,2022-12-23,13848.23
+404,Daniela Abreu,Desenvolvedor Sênior,Desenvolvimento,2024-05-16,5978.14
+405,Benicio Silveira,Gerente de Projeto,Dados,2024-07-16,10490.44
+406,Fernando Araújo,Desenvolvedor Sênior,Administrativo,2025-06-11,2217.75
+407,Theo Câmara,Analista de Dados,Consultoria,2025-09-18,7860.86
+408,Sr. Theodoro Teixeira,Estagiário,Dados,2019-05-19,5654.52
+409,Lorena Brito,Estagiário,Administrativo,2017-10-06,6058.63
+410,Renan Pastor,Estagiário,Dados,2023-07-24,4135.21
+411,Emanuelly Sampaio,Recursos Humanos,Desenvolvimento,2023-11-27,3400.36
+412,Antonella Barros,Gerente de Projeto,Dados,2021-05-02,4164.73
+413,Mirella da Mata,Desenvolvedor Sênior,Administrativo,2024-11-11,7149.68
+414,Dante da Mota,Recursos Humanos,Administrativo,2023-06-06,6232.91
+415,Bella Mendes,Recursos Humanos,Dados,2020-03-12,5176.02
+416,Bella Porto,Analista de Dados,Desenvolvimento,2021-06-13,7032.98
+417,Luiza Fonseca,Desenvolvedor Sênior,Consultoria,2019-09-02,7024.99
+418,Pietra Abreu,Gerente de Projeto,Consultoria,2025-05-26,13343.81
+419,Henrique Moraes,Desenvolvedor Pleno,Desenvolvimento,2022-02-24,3190.5
+420,Antony Siqueira,Recursos Humanos,Administrativo,2023-02-11,8796.26
+421,Brayan Castro,Recursos Humanos,Dados,2023-01-08,5652.94
+422,Dr. Vitor Hugo Sales,Analista de Dados,Consultoria,2017-06-17,2050.01
+423,Pietro Sampaio,Estagiário,Desenvolvimento,2021-01-20,4699.39
+424,Caroline Nogueira,Estagiário,Consultoria,2024-07-30,7044.94
+425,Rodrigo Gomes,Analista de Dados,Dados,2023-09-19,4372.22
+426,Sarah Rezende,Analista de Dados,Consultoria,2021-07-15,13174.9
+427,Vitor Siqueira,Analista de Dados,Administrativo,2020-03-24,7451.87
+428,Laís Aragão,Analista de Dados,Administrativo,2022-01-18,2429.97
+429,Maria Flor Campos,Desenvolvedor Sênior,Desenvolvimento,2020-02-04,6276.85
+430,Fernando Duarte,Analista de Dados,Consultoria,2023-10-29,16934.67
+431,Isabelly Moraes,Recursos Humanos,Desenvolvimento,2019-10-01,5990.67
+432,Gael Mendes,Desenvolvedor Sênior,Consultoria,2025-03-06,2037.44
+433,Isaac Mendonça,Analista de Dados,Consultoria,2020-07-25,3663.73
+434,Pedro Rezende,Desenvolvedor Júnior,Consultoria,2019-11-23,6017.66
+435,Samuel Marques,Desenvolvedor Júnior,Dados,2019-01-23,7903.91
+436,Sara Fonseca,Estagiário,Desenvolvimento,2022-10-04,14897.74
+437,Ana Júlia Souza,Desenvolvedor Júnior,Administrativo,2022-01-30,6012.47
+438,Cauê Montenegro,Gerente de Projeto,Desenvolvimento,2018-06-04,1996.9
+439,Dr. José Pedro da Luz,Estagiário,Administrativo,2021-10-01,6111.4
+440,Alice Nogueira,Recursos Humanos,Dados,2017-10-08,3212.22
+441,Lucas Mendonça,Analista de Dados,Administrativo,2016-11-30,11493.67
+442,Srta. Raquel da Rocha,Desenvolvedor Sênior,Administrativo,2024-09-13,17588.98
+443,Hellena Novais,Desenvolvedor Pleno,Consultoria,2021-03-04,11514.3
+444,Eloah da Costa,Gerente de Projeto,Administrativo,2021-09-27,1795.91
+445,Gael Monteiro,Gerente de Projeto,Consultoria,2024-10-23,3248.58
+446,Isabel Pinto,Estagiário,Desenvolvimento,2016-05-28,8927.98
+447,Ana Lívia Mendes,Desenvolvedor Sênior,Desenvolvimento,2021-01-23,7731.92
+448,Srta. Maria Luísa Brito,Recursos Humanos,Administrativo,2019-04-08,12518.63
+449,Clarice Macedo,Recursos Humanos,Administrativo,2023-07-07,1898.9
+450,Thiago Siqueira,Desenvolvedor Sênior,Administrativo,2024-12-12,7863.17
+451,Sr. Arthur Miguel Novais,Desenvolvedor Júnior,Administrativo,2022-01-06,8250.86
+452,Ágatha Mendes,Desenvolvedor Pleno,Administrativo,2020-12-02,16264.37
+453,Manuela Almeida,Recursos Humanos,Desenvolvimento,2024-12-29,7414.64
+454,Srta. Joana Pires,Desenvolvedor Pleno,Dados,2024-09-29,4485.81
+455,Heloísa Pinto,Estagiário,Desenvolvimento,2021-07-21,11134.69
+456,Sabrina Rocha,Estagiário,Administrativo,2019-05-08,2082.09
+457,Breno Moreira,Recursos Humanos,Dados,2016-11-20,3012.69
+458,Josué da Mota,Gerente de Projeto,Desenvolvimento,2019-07-08,14778.29
+459,Miguel Costela,Gerente de Projeto,Dados,2016-12-17,19857.67
+460,Srta. Cecilia Cunha,Desenvolvedor Sênior,Dados,2019-01-06,10533.01
+461,Isabel Martins,Recursos Humanos,Dados,2025-01-25,8473.35
+462,Eduarda Mendes,Desenvolvedor Pleno,Administrativo,2024-03-05,8737.59
+463,Isis Porto,Desenvolvedor Sênior,Administrativo,2025-10-01,7958.55
+464,Anna Liz Guerra,Recursos Humanos,Consultoria,2019-01-17,5341.21
+465,Bruna Gonçalves,Desenvolvedor Júnior,Dados,2018-11-01,18141.77
+466,Lara Melo,Desenvolvedor Júnior,Administrativo,2024-11-09,16898.44
+467,Laís da Cunha,Desenvolvedor Sênior,Desenvolvimento,2016-12-14,7728.13
+468,Enzo Jesus,Analista de Dados,Dados,2025-05-06,8001.84
+469,Alice Guerra,Desenvolvedor Pleno,Administrativo,2022-02-01,5452.25
+470,Isaque Casa Grande,Recursos Humanos,Consultoria,2016-04-12,13179.92
+471,Maysa Correia,Desenvolvedor Sênior,Dados,2017-05-01,5100.7
+472,Léo Ferreira,Desenvolvedor Júnior,Desenvolvimento,2019-02-16,6095.52
+473,Dra. Maria Isis da Rocha,Desenvolvedor Júnior,Desenvolvimento,2024-12-02,1782.07
+474,Sr. Lorenzo Siqueira,Analista de Dados,Administrativo,2019-12-22,11633.89
+475,Nathan da Cruz,Estagiário,Desenvolvimento,2019-09-07,3773.88
+476,Laura Alves,Gerente de Projeto,Dados,2018-05-07,13985.38
+477,João Guilherme Duarte,Desenvolvedor Júnior,Dados,2021-02-22,6351.04
+478,Juliana Fernandes,Gerente de Projeto,Dados,2020-04-28,1807.46
+479,Dr. Pietro Albuquerque,Desenvolvedor Sênior,Consultoria,2019-03-29,11572.27
+480,Melina Silva,Desenvolvedor Júnior,Administrativo,2017-03-24,3387.33
+481,Sophie Borges,Desenvolvedor Júnior,Administrativo,2018-08-10,15988.32
+482,Caroline Albuquerque,Desenvolvedor Júnior,Desenvolvimento,2020-04-09,7316.29
+483,Vinícius Duarte,Gerente de Projeto,Dados,2018-01-08,8715.32
+484,Dra. Melina Gomes,Desenvolvedor Júnior,Desenvolvimento,2021-09-07,15331.64
+485,Anthony Cavalcante,Recursos Humanos,Consultoria,2022-04-08,4211.7
+486,Srta. Maya Ramos,Gerente de Projeto,Desenvolvimento,2023-04-13,10210.99
+487,Maysa Cardoso,Gerente de Projeto,Administrativo,2017-11-15,5179.54
+488,José Vargas,Desenvolvedor Sênior,Consultoria,2019-04-05,8144.93
+489,Arthur Gabriel Cavalcanti,Estagiário,Administrativo,2022-07-17,3630.59
+490,Otávio Siqueira,Estagiário,Administrativo,2023-02-28,18076.47
+491,Srta. Emilly Viana,Gerente de Projeto,Dados,2016-11-04,4529.04
+492,Ísis Almeida,Desenvolvedor Sênior,Dados,2018-11-17,12672.36
+493,Sr. Rhavi Lima,Analista de Dados,Dados,2017-04-08,5387.03
+494,Aurora Borges,Estagiário,Desenvolvimento,2018-06-16,1667.75
+495,Dr. Eduardo Gomes,Recursos Humanos,Administrativo,2022-10-21,1803.21
+496,Luiz Miguel Rocha,Desenvolvedor Pleno,Dados,2018-06-01,7293.01
+497,Dr. Josué da Costa,Desenvolvedor Sênior,Consultoria,2022-10-16,3381.28
+498,Dom Aparecida,Gerente de Projeto,Dados,2016-07-17,2145.65
+499,Antony Barros,Estagiário,Consultoria,2023-02-02,7338.73
+500,Ana Alves,Desenvolvedor Pleno,Consultoria,2019-03-01,10183.87
+501,Ravi Mendonça,Desenvolvedor Sênior,Dados,2025-04-09,4657.49
+502,Henrique da Luz,Gerente de Projeto,Dados,2020-05-15,13927.11
+503,Gael Henrique Rios,Desenvolvedor Júnior,Desenvolvimento,2025-04-16,7634.52
+504,João Lucas Nogueira,Recursos Humanos,Desenvolvimento,2024-03-04,3983.0
+505,Sr. Theodoro Pimenta,Gerente de Projeto,Administrativo,2020-10-10,4653.73
+506,Yuri Campos,Recursos Humanos,Consultoria,2017-03-13,7015.13
+507,Guilherme Camargo,Recursos Humanos,Desenvolvimento,2023-02-26,11985.91
+508,Sr. Theodoro Pires,Estagiário,Dados,2020-12-20,1907.45
+509,Dr. Otávio da Luz,Recursos Humanos,Consultoria,2022-11-06,5261.76
+510,Leonardo Aparecida,Desenvolvedor Sênior,Dados,2018-03-23,3780.01
+511,Luiz Miguel Pimenta,Desenvolvedor Sênior,Consultoria,2016-10-28,12245.79
+512,Maria Eduarda Pastor,Analista de Dados,Dados,2017-07-31,5706.62
+513,Davi Lucca Campos,Recursos Humanos,Dados,2024-08-01,5203.64
+514,Isadora Martins,Estagiário,Administrativo,2017-01-22,5102.39
+515,Laís Sousa,Gerente de Projeto,Dados,2017-07-28,14268.34
+516,Davi Lucca Montenegro,Desenvolvedor Sênior,Desenvolvimento,2024-11-16,3609.46
+517,Antony Silva,Estagiário,Administrativo,2019-06-09,5108.56
+518,Daniel Farias,Desenvolvedor Sênior,Desenvolvimento,2016-01-10,7588.06
+519,Sr. Igor Alves,Estagiário,Administrativo,2016-06-10,4016.71
+520,João Vitor da Paz,Estagiário,Dados,2022-01-18,7349.85
+521,Sr. Thales da Luz,Estagiário,Consultoria,2017-06-25,15255.68
+522,Maria Liz Cardoso,Gerente de Projeto,Dados,2016-06-16,4944.95
+523,Yan da Cunha,Desenvolvedor Pleno,Dados,2025-10-02,3028.75
+524,Rebeca Melo,Desenvolvedor Pleno,Desenvolvimento,2017-12-27,15490.82
+525,Ana Luiza Aparecida,Gerente de Projeto,Consultoria,2019-12-11,7346.81
+526,Melissa Rezende,Desenvolvedor Sênior,Consultoria,2020-05-17,5497.0
+527,Breno Vieira,Desenvolvedor Pleno,Administrativo,2016-01-17,8068.58
+528,Lucca da Rocha,Analista de Dados,Consultoria,2020-11-14,5551.44
+529,Rebeca Pacheco,Desenvolvedor Sênior,Consultoria,2020-03-20,10300.16
+530,Srta. Hadassa Almeida,Analista de Dados,Administrativo,2022-10-27,13237.21
+531,Maria Luísa da Conceição,Desenvolvedor Júnior,Consultoria,2020-12-23,5004.5
+532,Sr. Rafael Montenegro,Desenvolvedor Sênior,Consultoria,2024-01-13,9810.2
+533,Isadora Casa Grande,Desenvolvedor Pleno,Administrativo,2020-11-30,16737.06
+534,Sr. Lorenzo da Luz,Analista de Dados,Consultoria,2019-03-06,18990.55
+535,Ísis Fonseca,Desenvolvedor Júnior,Dados,2017-01-28,15450.38
+536,Maria Flor Melo,Recursos Humanos,Consultoria,2017-01-13,12260.17
+537,Stephany Viana,Recursos Humanos,Administrativo,2023-10-04,4404.42
+538,Erick Porto,Estagiário,Consultoria,2025-04-17,2107.24
+539,Sr. Lucca da Cruz,Desenvolvedor Sênior,Administrativo,2024-05-14,5447.45
+540,Dr. José Pedro da Cunha,Gerente de Projeto,Consultoria,2020-08-06,12552.92
+541,Isabela Nunes,Gerente de Projeto,Administrativo,2017-01-03,2381.77
+542,Davi Miguel Correia,Recursos Humanos,Desenvolvimento,2021-01-19,12698.57
+543,Manuela Nogueira,Estagiário,Administrativo,2015-10-30,4434.4
+544,Arthur Gabriel Macedo,Desenvolvedor Júnior,Desenvolvimento,2025-07-05,16073.21
+545,Ana Sophia Rios,Desenvolvedor Pleno,Dados,2016-10-03,4582.1
+546,Benício da Rosa,Desenvolvedor Sênior,Administrativo,2017-12-05,6558.56
+547,Bella Pires,Desenvolvedor Júnior,Administrativo,2025-06-05,18678.18
+548,Mirella Gomes,Gerente de Projeto,Desenvolvimento,2021-01-05,7707.81
+549,Luiza Souza,Desenvolvedor Sênior,Dados,2020-09-12,4226.31
+550,Vitor Lopes,Desenvolvedor Pleno,Consultoria,2017-04-23,13873.28
+551,Isabel Leão,Estagiário,Dados,2020-06-05,6558.7
+552,Sra. Luna Rodrigues,Recursos Humanos,Administrativo,2015-10-30,6048.02
+553,Dr. Isaac Viana,Analista de Dados,Administrativo,2018-07-28,6850.56
+554,Sr. Valentim Gonçalves,Desenvolvedor Pleno,Consultoria,2022-10-14,5274.55
+555,Sr. Leandro Oliveira,Recursos Humanos,Desenvolvimento,2017-11-16,4057.39
+556,Yuri Caldeira,Recursos Humanos,Administrativo,2015-11-10,8601.89
+557,Asafe Correia,Desenvolvedor Pleno,Dados,2022-06-16,1790.12
+558,Ana Cecília Pereira,Desenvolvedor Sênior,Consultoria,2023-04-20,4990.01
+559,Esther Azevedo,Recursos Humanos,Desenvolvimento,2017-10-15,6265.83
+560,João Vitor Correia,Desenvolvedor Pleno,Desenvolvimento,2016-02-08,5923.44
+561,Srta. Zoe Teixeira,Desenvolvedor Pleno,Consultoria,2022-07-05,10436.76
+562,Rafael da Mota,Recursos Humanos,Desenvolvimento,2020-12-06,4697.21
+563,Rael Cavalcanti,Recursos Humanos,Dados,2023-07-05,5168.74
+564,Bento Sousa,Desenvolvedor Júnior,Consultoria,2016-07-25,6709.78
+565,Dra. Luísa Ramos,Desenvolvedor Júnior,Desenvolvimento,2020-06-01,8362.1
+566,Rael da Rocha,Recursos Humanos,Desenvolvimento,2022-09-22,3084.93
+567,Leandro Almeida,Analista de Dados,Dados,2023-01-12,7617.25
+568,Yan Sá,Recursos Humanos,Dados,2017-12-17,4635.06
+569,João Lucas Câmara,Desenvolvedor Júnior,Dados,2025-07-28,2186.39
+570,Luísa Novais,Desenvolvedor Sênior,Desenvolvimento,2017-03-12,5767.69
+571,Maria Isis Souza,Desenvolvedor Sênior,Dados,2015-11-25,1802.12
+572,Henrique Alves,Recursos Humanos,Desenvolvimento,2020-01-11,6762.61
+573,João Lucas da Costa,Estagiário,Administrativo,2020-11-04,12655.89
+574,Dra. Maria Vitória Sousa,Desenvolvedor Júnior,Desenvolvimento,2019-05-04,1922.42
+575,Ana Sousa,Analista de Dados,Consultoria,2024-09-04,18386.54
+576,Enzo Camargo,Gerente de Projeto,Consultoria,2022-09-11,6522.11
+577,Danilo Casa Grande,Analista de Dados,Dados,2017-04-24,5896.11
+578,Ana Júlia da Costa,Analista de Dados,Dados,2022-06-26,6592.75
+579,João Felipe Ribeiro,Desenvolvedor Júnior,Desenvolvimento,2025-04-17,8551.5
+580,Dr. Antônio da Luz,Desenvolvedor Pleno,Administrativo,2018-06-18,7246.29
+581,Leandro Monteiro,Recursos Humanos,Consultoria,2017-12-22,17666.47
+582,Davi Lucca Macedo,Desenvolvedor Pleno,Desenvolvimento,2022-06-16,11892.58
+583,Yasmin Moura,Recursos Humanos,Dados,2021-06-16,8211.34
+584,Isabel da Rosa,Analista de Dados,Dados,2025-03-16,4187.78
+585,João Miguel Alves,Desenvolvedor Pleno,Desenvolvimento,2022-11-25,11549.04
+586,Helena Cassiano,Desenvolvedor Pleno,Desenvolvimento,2023-10-05,6123.52
+587,Maria Laura Camargo,Desenvolvedor Pleno,Desenvolvimento,2024-01-18,7348.89
+588,Sarah Cardoso,Recursos Humanos,Consultoria,2022-01-29,4617.64
+589,Letícia Martins,Desenvolvedor Pleno,Desenvolvimento,2019-09-30,14971.22
+590,Pedro Miguel Vasconcelos,Analista de Dados,Desenvolvimento,2022-03-05,5526.8
+591,Kamilly Aparecida,Desenvolvedor Sênior,Administrativo,2024-05-17,1670.07
+592,Renan Monteiro,Recursos Humanos,Desenvolvimento,2024-01-17,7667.58
+593,Matteo Alves,Desenvolvedor Sênior,Desenvolvimento,2019-07-16,1671.69
+594,Sr. Ravy Brito,Desenvolvedor Pleno,Dados,2020-02-01,3294.04
+595,Isabelly Farias,Desenvolvedor Júnior,Desenvolvimento,2021-07-31,6328.73
+596,Manuela Leão,Desenvolvedor Júnior,Consultoria,2025-02-27,13395.39
+597,Ravy Garcia,Desenvolvedor Júnior,Administrativo,2019-08-24,5636.91
+598,Brayan Casa Grande,Desenvolvedor Júnior,Administrativo,2025-04-09,13133.68
+599,Manuela Sampaio,Desenvolvedor Sênior,Dados,2021-07-25,12771.99
+600,Srta. Maitê Costela,Analista de Dados,Administrativo,2022-07-10,14136.44
+601,Júlia Fernandes,Recursos Humanos,Desenvolvimento,2016-03-02,6165.88
+602,Raquel Gomes,Analista de Dados,Dados,2020-06-14,3165.66
+603,Maitê Peixoto,Analista de Dados,Desenvolvimento,2020-03-17,6579.78
+604,Gael Henrique Azevedo,Analista de Dados,Desenvolvimento,2022-02-10,3104.08
+605,Lívia Cardoso,Recursos Humanos,Consultoria,2022-02-14,18983.46
+606,Catarina Cavalcanti,Desenvolvedor Pleno,Dados,2020-05-02,13295.94
+607,Maria Cirino,Recursos Humanos,Administrativo,2021-11-15,8929.23
+608,Sr. Renan Pastor,Desenvolvedor Pleno,Administrativo,2017-04-20,7203.53
+609,Alice Santos,Desenvolvedor Júnior,Desenvolvimento,2019-05-07,2274.97
+610,Carlos Eduardo Novais,Estagiário,Desenvolvimento,2022-11-14,7924.29
+611,André Novaes,Desenvolvedor Sênior,Dados,2019-09-25,5097.45
+612,Felipe Cunha,Analista de Dados,Desenvolvimento,2024-09-11,2080.7
+613,Maria Liz Câmara,Analista de Dados,Dados,2025-01-14,6882.14
+614,Valentim Aparecida,Desenvolvedor Júnior,Dados,2016-02-20,15806.75
+615,Giovanna Pastor,Desenvolvedor Júnior,Dados,2020-10-19,3784.64
+616,Kevin Souza,Recursos Humanos,Administrativo,2024-03-14,7497.72
+617,Nicole Guerra,Analista de Dados,Dados,2021-12-15,9980.92
+618,Theo Almeida,Estagiário,Consultoria,2025-07-11,11342.62
+619,Guilherme Pereira,Estagiário,Desenvolvimento,2025-10-11,7698.83
+620,Bento Novaes,Desenvolvedor Sênior,Administrativo,2020-12-23,4256.86
+621,Bernardo Ferreira,Desenvolvedor Pleno,Administrativo,2017-10-24,1932.38
+622,Marcos Vinicius Lopes,Estagiário,Administrativo,2020-04-13,6629.29
+623,Milena Pimenta,Desenvolvedor Júnior,Desenvolvimento,2024-02-07,7186.25
+624,Dr. Igor Azevedo,Desenvolvedor Pleno,Consultoria,2019-02-07,4890.23
+625,Vitória Santos,Analista de Dados,Administrativo,2025-03-23,5468.64
+626,Raul Caldeira,Analista de Dados,Desenvolvimento,2017-09-07,5624.49
+627,Ana Júlia Abreu,Estagiário,Administrativo,2022-02-06,6798.7
+628,Davi Lucas Lopes,Recursos Humanos,Administrativo,2024-03-21,4636.06
+629,Lorena Cassiano,Desenvolvedor Júnior,Dados,2017-03-29,7238.03
+630,Ayla Vieira,Estagiário,Desenvolvimento,2024-10-17,4264.93
+631,Ana Cecília da Conceição,Analista de Dados,Dados,2023-11-18,8913.4
+632,Pedro da Costa,Desenvolvedor Júnior,Desenvolvimento,2021-02-15,1718.12
+633,Dr. Danilo da Mata,Recursos Humanos,Administrativo,2020-11-24,4676.42
+634,Sara Sales,Analista de Dados,Consultoria,2025-04-05,4952.57
+635,Gustavo Ramos,Estagiário,Consultoria,2019-04-27,7033.71
+636,Emanuelly Monteiro,Analista de Dados,Consultoria,2016-06-18,12050.31
+637,Larissa Rezende,Gerente de Projeto,Desenvolvimento,2020-10-07,2303.61
+638,Lucas Novais,Desenvolvedor Pleno,Desenvolvimento,2022-12-17,5632.06
+639,Isaac Castro,Recursos Humanos,Consultoria,2016-07-02,4834.88
+640,Luara Melo,Desenvolvedor Pleno,Administrativo,2025-07-03,5045.62
+641,Pedro Miguel Brito,Recursos Humanos,Desenvolvimento,2021-04-05,3056.78
+642,Sra. Giovanna Borges,Desenvolvedor Pleno,Dados,2022-06-18,1666.12
+643,Luiza Rocha,Recursos Humanos,Dados,2020-02-14,10622.72
+644,Dr. Enzo Pereira,Recursos Humanos,Administrativo,2017-02-09,11725.67
+645,Théo Cirino,Desenvolvedor Sênior,Consultoria,2021-02-23,8732.33
+646,Sarah Pereira,Analista de Dados,Administrativo,2024-07-22,1615.33
+647,Juan Cardoso,Recursos Humanos,Desenvolvimento,2022-08-12,9027.53
+648,Luiz Felipe Sampaio,Estagiário,Desenvolvimento,2022-05-01,4229.42
+649,Maria Vitória Castro,Desenvolvedor Júnior,Desenvolvimento,2022-09-17,5471.69
+650,Stephany Araújo,Estagiário,Consultoria,2025-03-15,10424.06
+651,José Santos,Analista de Dados,Administrativo,2023-03-05,5285.27
+652,Yasmin Costa,Gerente de Projeto,Administrativo,2023-11-12,11553.96
+653,Heitor da Mota,Desenvolvedor Júnior,Dados,2024-01-02,15564.73
+654,Dr. Ravi das Neves,Estagiário,Consultoria,2023-12-26,3248.2
+655,Joana Lopes,Desenvolvedor Sênior,Administrativo,2019-02-05,6634.96
+656,Luan Mendes,Desenvolvedor Júnior,Desenvolvimento,2023-02-01,8097.08
+657,Isaque Almeida,Estagiário,Administrativo,2020-05-12,6825.4
+658,Elisa Caldeira,Estagiário,Dados,2018-01-29,8826.43
+659,Juliana da Paz,Analista de Dados,Administrativo,2023-10-11,14517.25
+660,Allana Leão,Desenvolvedor Pleno,Consultoria,2019-07-03,4074.45
+661,Dr. Benício Oliveira,Estagiário,Dados,2023-08-05,6180.77
+662,Ana Beatriz Pinto,Desenvolvedor Júnior,Administrativo,2020-07-13,12914.62
+663,João Miguel Santos,Estagiário,Dados,2017-07-17,1938.61
+664,Olívia Siqueira,Estagiário,Dados,2023-11-23,4480.1
+665,Benjamin Peixoto,Desenvolvedor Júnior,Dados,2019-03-30,2382.21
+666,Ravi Ramos,Desenvolvedor Júnior,Desenvolvimento,2017-08-25,7054.43
+667,Alana Fernandes,Gerente de Projeto,Desenvolvimento,2016-03-06,13033.5
+668,Bento da Costa,Estagiário,Administrativo,2018-10-07,17140.74
+669,Dr. Lucas Gabriel Alves,Desenvolvedor Pleno,Desenvolvimento,2020-08-19,4380.24
+670,Maria Flor Cirino,Estagiário,Administrativo,2023-05-17,11677.59
+671,Sarah Sampaio,Desenvolvedor Sênior,Consultoria,2023-07-31,8775.61
+672,Olívia Sousa,Estagiário,Desenvolvimento,2025-05-22,3921.63
+673,Bryan Aragão,Desenvolvedor Pleno,Consultoria,2021-09-18,10641.73
+674,Daniela da Cruz,Desenvolvedor Júnior,Consultoria,2019-06-07,6878.1
+675,Eduardo Rios,Recursos Humanos,Administrativo,2023-04-21,1549.93
+676,Heloisa Sousa,Analista de Dados,Dados,2016-11-08,2224.29
+677,Joana Sousa,Estagiário,Administrativo,2016-12-02,3651.64
+678,Lucca Souza,Estagiário,Desenvolvimento,2023-05-03,10179.42
+679,Sr. Calebe Porto,Recursos Humanos,Consultoria,2024-04-02,5164.39
+680,Maria Julia Rios,Desenvolvedor Júnior,Administrativo,2022-11-02,4247.56
+681,Dr. Valentim Caldeira,Analista de Dados,Consultoria,2018-06-12,6261.15
+682,Srta. Raquel Souza,Analista de Dados,Desenvolvimento,2024-09-30,4629.41
+683,Vicente Cavalcanti,Desenvolvedor Sênior,Desenvolvimento,2018-01-28,8625.52
+684,Raul Mendes,Estagiário,Administrativo,2025-02-28,14564.21
+685,Sr. Théo Novais,Desenvolvedor Júnior,Administrativo,2017-10-20,6992.13
+686,Eduarda Castro,Analista de Dados,Desenvolvimento,2020-09-21,1959.81
+687,Alícia Ramos,Desenvolvedor Sênior,Dados,2019-02-25,7610.75
+688,Dra. Ana Laura Rios,Desenvolvedor Júnior,Dados,2020-12-08,12969.64
+689,João Guilherme das Neves,Desenvolvedor Pleno,Dados,2025-06-13,17334.0
+690,Sarah Silveira,Desenvolvedor Júnior,Consultoria,2020-10-26,4763.54
+691,Raul Abreu,Estagiário,Desenvolvimento,2020-08-02,5513.71
+692,Gustavo Henrique Caldeira,Recursos Humanos,Dados,2017-08-07,4472.86
+693,Davi Miguel Freitas,Desenvolvedor Sênior,Administrativo,2017-02-24,2250.07
+694,Josué Câmara,Recursos Humanos,Dados,2024-01-18,1876.53
+695,Sabrina Campos,Gerente de Projeto,Dados,2021-08-04,7948.92
+696,Zoe Pastor,Gerente de Projeto,Dados,2025-03-03,16159.66
+697,Luiz Felipe Ribeiro,Gerente de Projeto,Consultoria,2017-06-16,14725.54
+698,Isadora Macedo,Recursos Humanos,Consultoria,2024-06-07,2002.25
+699,Maria Isis Sampaio,Analista de Dados,Consultoria,2022-12-05,5466.23
+700,Marina Gonçalves,Analista de Dados,Consultoria,2021-06-04,5101.76
+701,Nina Leão,Estagiário,Desenvolvimento,2023-12-12,7777.08
+702,Valentim Costela,Desenvolvedor Pleno,Administrativo,2016-08-15,5923.57
+703,Dra. Isabella Pimenta,Gerente de Projeto,Desenvolvimento,2025-01-14,12368.32
+704,Dr. Bryan Silveira,Desenvolvedor Pleno,Dados,2017-02-27,8324.75
+705,Sr. Davi Miguel Lopes,Analista de Dados,Desenvolvimento,2017-02-07,3672.23
+706,Henry Borges,Estagiário,Administrativo,2023-08-04,18796.9
+707,Cecilia Andrade,Analista de Dados,Consultoria,2018-11-01,7003.69
+708,Enzo da Conceição,Analista de Dados,Administrativo,2019-10-06,9968.32
+709,Pietro Cavalcante,Desenvolvedor Sênior,Administrativo,2023-04-04,1790.7
+710,Ian Montenegro,Desenvolvedor Pleno,Consultoria,2021-08-05,6197.75
+711,Srta. Maria Eduarda da Luz,Desenvolvedor Júnior,Consultoria,2017-02-10,8724.19
+712,Henrique Cunha,Analista de Dados,Dados,2025-09-26,4929.11
+713,Pedro Gomes,Desenvolvedor Pleno,Dados,2020-04-29,5276.3
+714,Ana Cecília da Rocha,Desenvolvedor Júnior,Administrativo,2016-08-25,6578.75
+715,Dr. João Vitor da Rocha,Estagiário,Consultoria,2020-01-12,7565.61
+716,Lívia Pacheco,Analista de Dados,Dados,2024-01-26,6138.14
+717,Ana Clara Dias,Recursos Humanos,Dados,2022-03-14,12671.62
+718,Clara Guerra,Desenvolvedor Pleno,Consultoria,2024-08-30,4245.25
+719,Maria Clara Leão,Desenvolvedor Júnior,Dados,2019-11-01,2129.11
+720,Heloisa Pereira,Desenvolvedor Pleno,Consultoria,2022-09-26,7035.93
+721,Enrico Cavalcanti,Gerente de Projeto,Administrativo,2019-05-26,11433.76
+722,Maria Isis da Cunha,Recursos Humanos,Dados,2025-05-23,2031.04
+723,Yago Cardoso,Estagiário,Consultoria,2018-11-27,13387.43
+724,Maria Liz Moraes,Analista de Dados,Desenvolvimento,2024-11-27,16416.06
+725,Ana Farias,Recursos Humanos,Consultoria,2020-04-18,16566.81
+726,Sra. Cecilia da Cunha,Gerente de Projeto,Administrativo,2016-03-01,11397.59
+727,José das Neves,Estagiário,Consultoria,2023-09-01,1663.31
+728,Melissa Machado,Recursos Humanos,Administrativo,2018-01-30,14998.2
+729,Vinicius Gonçalves,Recursos Humanos,Administrativo,2019-10-08,4347.47
+730,Rebeca Nogueira,Desenvolvedor Sênior,Administrativo,2022-12-14,12514.72
+731,Rafael da Rocha,Desenvolvedor Sênior,Dados,2016-07-15,6754.84
+732,Ana Beatriz Cavalcante,Desenvolvedor Pleno,Administrativo,2016-11-18,4594.32
+733,Eduarda Andrade,Desenvolvedor Pleno,Desenvolvimento,2019-04-07,7315.84
+734,Otto Cardoso,Desenvolvedor Sênior,Dados,2017-04-21,7028.26
+735,Manuella Machado,Estagiário,Desenvolvimento,2025-07-08,7839.81
+736,Mateus Ribeiro,Analista de Dados,Desenvolvimento,2023-07-23,12215.55
+737,Dr. Guilherme da Mota,Gerente de Projeto,Consultoria,2017-12-30,4431.36
+738,Henrique Sá,Recursos Humanos,Consultoria,2017-02-24,7863.01
+739,Sr. Kaique Novaes,Analista de Dados,Consultoria,2018-02-07,1745.77
+740,Srta. Zoe Rodrigues,Desenvolvedor Pleno,Consultoria,2020-08-26,4704.7
+741,Maria Vitória Azevedo,Desenvolvedor Pleno,Desenvolvimento,2017-01-08,15245.59
+742,Dr. Juan Caldeira,Analista de Dados,Dados,2019-04-24,5425.65
+743,Maria Luísa Costa,Estagiário,Dados,2016-07-07,7462.71
+744,Elisa Teixeira,Desenvolvedor Sênior,Dados,2021-06-04,1526.54
+745,Enzo Cardoso,Desenvolvedor Júnior,Dados,2018-05-25,6611.87
+746,Lorenzo Barros,Estagiário,Consultoria,2021-03-01,6743.06
+747,Ana Julia Barbosa,Desenvolvedor Pleno,Consultoria,2024-05-16,7171.22
+748,Luiz Fernando Pires,Desenvolvedor Júnior,Administrativo,2024-05-14,9191.96
+749,Amanda Novais,Recursos Humanos,Administrativo,2017-10-14,7499.8
+750,Sra. Kamilly Almeida,Desenvolvedor Pleno,Administrativo,2019-05-06,4958.64
+751,Mariah Moraes,Analista de Dados,Administrativo,2023-01-15,15171.14
+752,Amanda Cavalcante,Gerente de Projeto,Desenvolvimento,2023-07-16,2263.25
+753,João Gabriel Montenegro,Desenvolvedor Sênior,Consultoria,2024-02-24,8176.51
+754,Sr. Luiz Otávio Montenegro,Desenvolvedor Júnior,Consultoria,2017-12-06,4557.38
+755,Gabriel Marques,Desenvolvedor Júnior,Consultoria,2020-07-26,1768.29
+756,Srta. Ana Vitória Jesus,Desenvolvedor Sênior,Dados,2021-07-03,6304.56
+757,Daniel Gonçalves,Desenvolvedor Sênior,Dados,2022-12-07,11744.88
+758,Otávio Monteiro,Desenvolvedor Sênior,Desenvolvimento,2016-10-21,1570.67
+759,Olívia Almeida,Desenvolvedor Júnior,Desenvolvimento,2025-05-20,1865.54
+760,João Felipe Sales,Gerente de Projeto,Dados,2017-08-01,5278.7
+761,Sra. Ana Cecília Guerra,Desenvolvedor Júnior,Administrativo,2022-11-16,13686.5
+762,Ísis Garcia,Analista de Dados,Consultoria,2024-07-18,2375.33
+763,Sr. Vitor Gabriel Abreu,Desenvolvedor Júnior,Consultoria,2020-06-17,1888.85
+764,Ravy Farias,Desenvolvedor Sênior,Consultoria,2025-10-12,16997.38
+765,Ana Beatriz Borges,Desenvolvedor Pleno,Desenvolvimento,2020-04-22,19137.18
+766,Gabriel Castro,Analista de Dados,Desenvolvimento,2024-01-15,3189.22
+767,Isis Rocha,Gerente de Projeto,Administrativo,2019-08-24,8126.3
+768,Emanuella Correia,Recursos Humanos,Consultoria,2024-05-17,7046.74
+769,Juliana da Cunha,Recursos Humanos,Dados,2019-05-22,5694.04
+770,Ana Júlia Vargas,Desenvolvedor Júnior,Administrativo,2018-01-08,14316.45
+771,Antônio Novaes,Desenvolvedor Júnior,Desenvolvimento,2021-02-23,8747.61
+772,André Pereira,Estagiário,Consultoria,2020-09-18,18412.41
+773,Sr. João Duarte,Desenvolvedor Sênior,Desenvolvimento,2020-08-20,1550.63
+774,João Felipe Vasconcelos,Desenvolvedor Júnior,Administrativo,2019-09-18,7751.51
+775,Ian Borges,Desenvolvedor Sênior,Dados,2020-05-16,9346.71
+776,Melissa da Cruz,Analista de Dados,Consultoria,2017-08-03,3888.1
+777,Giovanna Dias,Desenvolvedor Pleno,Desenvolvimento,2016-11-12,6306.41
+778,Maria Luísa Cavalcanti,Desenvolvedor Sênior,Desenvolvimento,2022-04-22,7890.98
+779,Ana Vitória Nogueira,Estagiário,Desenvolvimento,2021-11-12,4605.89
+780,Anthony Gabriel Siqueira,Gerente de Projeto,Administrativo,2019-07-19,7340.9
+781,Rebeca Ferreira,Analista de Dados,Dados,2025-01-16,1552.37
+782,Maria Júlia Silveira,Recursos Humanos,Desenvolvimento,2016-12-22,1683.99
+783,Heloisa Ribeiro,Desenvolvedor Sênior,Desenvolvimento,2016-04-04,4793.19
+784,Dra. Daniela Cavalcante,Estagiário,Consultoria,2022-04-27,7594.83
+785,Vicente Lima,Analista de Dados,Desenvolvimento,2023-12-29,7456.95
+786,Eduarda Casa Grande,Desenvolvedor Júnior,Consultoria,2021-03-20,1930.05
+787,Srta. Sophie Pires,Desenvolvedor Júnior,Desenvolvimento,2021-04-03,1671.21
+788,Zoe da Cruz,Desenvolvedor Sênior,Consultoria,2016-05-17,2115.49
+789,Sr. Davi da Cruz,Desenvolvedor Júnior,Administrativo,2016-03-20,1793.96
+790,Yuri Rezende,Analista de Dados,Desenvolvimento,2019-06-30,5366.8
+791,Fernanda Porto,Desenvolvedor Pleno,Consultoria,2018-03-08,5166.39
+792,José Pedro Pinto,Desenvolvedor Sênior,Desenvolvimento,2019-06-08,2219.33
+793,Dr. Ravi Lucca Borges,Desenvolvedor Pleno,Dados,2017-04-04,10057.46
+794,Henrique Câmara,Estagiário,Consultoria,2025-02-18,10741.83
+795,Melina Gonçalves,Desenvolvedor Pleno,Dados,2018-05-19,2322.76
+796,Manuella Azevedo,Desenvolvedor Júnior,Administrativo,2018-03-12,16833.73
+797,Cecília Pereira,Desenvolvedor Sênior,Desenvolvimento,2020-07-03,2125.86
+798,Sra. Maria Flor Marques,Estagiário,Desenvolvimento,2018-04-05,8622.63
+799,Mariane Araújo,Estagiário,Administrativo,2016-11-24,14203.37
+800,Dra. Hellena Campos,Estagiário,Administrativo,2025-06-28,12009.87

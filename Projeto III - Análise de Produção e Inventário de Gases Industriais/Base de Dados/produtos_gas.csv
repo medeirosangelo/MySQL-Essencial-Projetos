@@ -1,0 +1,11 @@
+id_gas,nome_gas,tipo_cilindro,preco_m3
+1,Dióxido de Carbono - Medicinal,P40,741
+2,Dióxido de Carbono - Industrial,P80,4.311
+3,Argônio - Puro (Grau 5.0),P10,3.913
+4,Hidrogênio - Medicinal,P80,2.685
+5,Dióxido de Carbono - Puro (Grau 5.0),P40,3.933
+6,Oxigênio - Industrial,P10,3.523
+7,Oxigênio - Puro (Grau 5.0),P40,757
+8,Hélio - Medicinal,P10,1.667
+9,Hélio - Industrial,P10,4.206
+10,Nitrogênio - Medicinal,P40,2.31

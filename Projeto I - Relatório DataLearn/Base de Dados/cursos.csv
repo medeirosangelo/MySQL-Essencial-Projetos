@@ -1,0 +1,21 @@
+nome_curso,categoria,carga_horaria
+Python para Iniciantes,Programação,30
+Análise de Dados com Pandas,Visualização,20
+SQL Essencial,IA,30
+Machine Learning com Scikit-Learn,Programação,80
+Estatística Aplicada,Matemática,80
+Visualização de Dados,Engenharia,20
+Big Data Fundamentals,Matemática,60
+Introdução à IA,Visualização,60
+Programação em R,Visualização,20
+Deep Learning Básico,Visualização,60
+Banco de Dados Relacional,Visualização,60
+ETL e Data Pipelines,Visualização,80
+Power BI Avançado,Dados,60
+Dashboards Interativos,Banco de Dados,40
+Engenharia de Dados,IA,50
+Ciência de Dados para Negócios,Programação,30
+Storytelling com Dados,Visualização,40
+NoSQL e MongoDB,Banco de Dados,60
+Data Warehousing,Matemática,80
+Regressão e Modelos Preditivos,Banco de Dados,20
